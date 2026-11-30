@@ -53,7 +53,6 @@ Includes any plugin installed in [Modules](#modules) except `colorschemes`.
 
 # Showcase
 
-Neovide, 20% transparency, [Melange theme](https://github.com/savq/melange-nvim), a
-custom Recursive build and [this wallpaper](https://www.pixiv.net/en/artworks/144240521).
+Neovide, 20% transparency, [Melange theme](https://github.com/savq/melange-nvim), [a custom Recursive build](https://github.com/hachispin/recursive-code-config) and [this wallpaper](https://www.pixiv.net/en/artworks/144240521).
 
 ![A screenshot of some Rust code with this config](./showcase.png)
